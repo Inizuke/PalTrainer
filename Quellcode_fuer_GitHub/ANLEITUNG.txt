@@ -1,0 +1,90 @@
+﻿PALWORLD-TRAINER: KURZANLEITUNG
+===============================
+English: see GUIDE.txt. Entpacken, Virenscanner, Updates und Entfernen stehen in LIESMICH.txt.
+
+
+IN 3 SCHRITTEN STARTEN
+----------------------
+1. Palworld starten und deine eigene Welt laden, dann start.bat doppelklicken.
+2. Warten, bis oben im Trainer "Verbunden" steht.
+3. Links einen Bereich anklicken, oben eine Seite, dann einen Schalter umlegen. Das wirkt sofort.
+   Mit F12 blendest du den Trainer aus und spielst weiter, noch einmal F12 holt ihn zurück.
+
+
+DAS FENSTER
+-----------
+- Unter jedem Schalter steht kurz, was er tut. Bei mehreren Stufen ist die erste immer aus oder normal.
+- Oben rechts ist die Suche: ein Wort eintippen, Treffer anklicken, schon bist du auf der richtigen Seite.
+- Die Zahl neben einem Bereich sagt, wie viele Funktionen dort an sind. "Alles aus" steht links unten.
+- Gespeichert wird von selbst, beim nächsten Start ist alles wieder an. Nur "Fliegen", "Freie Kamera",
+  "Tempo der Welt", "Überraschungsbesuch", "Pal-Karussell", "Rattenfänger", "Feuerwerk" und die Spiele nicht.
+- Klappt etwas nicht, steht der Grund unten im Fenster.
+
+
+DIE BEREICHE
+------------
+ÜBERSICHT: was gerade an ist (ein Klick schaltet es aus), Sprache, "Favoriten" für deine liebste Auswahl.
+
+SPIELER: Schutz, Ausdauer, Tempo, Level und Punkte, Kamera.
+- Level, Punkte und Totems trägst du ein und drückst "Setzen" oder "Alle setzen". Sie bleiben im Spielstand.
+- "Röntgenblick" zeigt mit der Stufe "Seltenes" Truhen, Eier, Totems, Alphas und Glückspals durch Wände.
+
+KAMPF: Ausweichen, Zielen, Waffen, Nahkampf.
+- "Klingentanz": Schwert, Speer oder Keule in die Hand und zuschlagen. Der Gegner darf bis zu 15 m weit weg sein.
+- "Auto-Ausweichen" wirkt nur zu Fuß, nicht beim Reiten, Klettern, Gleiten oder Schwimmen. Mit "Vanilla" läuft
+  und rollt die Figur und wird manchmal noch getroffen, mit "Teleport" versetzt sie sich ein paar Meter.
+  "Konter" und "Zeitlupe beim Ausweichen" tun nur etwas, wenn es an ist.
+- "Aimbot" einschalten, dann das Mausrad gedrückt halten: Die Kamera folgt dem Ziel, solange du es hältst.
+- "Unendlich Munition" wirkt erst, wenn du die Waffe einmal normal geladen hast.
+
+PALS: eigene Pals bearbeiten, neue erzeugen, wilde steuern, Nester, Reiten, Zucht.
+- Pals > Pal erzeugen: Pal wählen, Level eintragen (dort steht erst einmal 1), dann "Ins Team holen".
+- Pals > In der Nähe: wilde Pals im Umkreis von 150 m herholen, fangen, einfrieren oder ohne Sattel reiten.
+- "Glückspals", "Raubpals" und "Menge wilder Pals" gelten nur für neue Pals: kurz wegreisen und zurückkommen.
+- "Zufällige Nester" mit "Arten + Level" würfelt jedes Level bis zum höchsten. Für den Anfang besser "Arten".
+
+SAMMELN: Angeln, Beute, Gegenstände.
+- "Angeln": Angel in die Hand, an eine Angelstelle stellen, Köder dabeihaben. Bei "Komplett" nur stehen bleiben.
+- Sammeln > Gegenstände: suchen, Anzahl, "Ins Inventar". Was nicht mehr hineinpasst, liegt vor dir am Boden.
+
+BASIS: Größe, Überfälle, Arbeiter, Essen, Felder.
+- "Größe der Basis" (35 bis 150 m) gilt für alle deine Basen. Einmal verstellt, gilt sie bei jedem Start.
+- "Basis-Level" geht nur nach oben. Beides bleibt im Spielstand.
+
+KREATIV: bauen, Figuren hinstellen, Kräfte, Spiele, Show.
+- Kreativ > Bauwerke: Gebäude, Größe und Stil wählen, dorthin schauen, wo es stehen soll, "Bauen".
+  "Farm" entsteht rund um deine Palbox: Hofhaus mit Küche, Felder, Weide, Pal-Betten und Wege. Vorher unter
+  Basis > Größe & Schutz die Basis vergrößern, dann wird auch die Farm größer.
+- Wächst Gras durch Böden und Wege: Basis > Größe & Schutz, "Kein Gras in Bauten".
+- "Telekinese" und "Machtstoß" erst einschalten, dann die Taste drücken. "Fliegen" geht gleich mit F9.
+- Kreativ > Spiele: "Pal-Arena", "Pal-Rennen", "Überlebenskampf" und "Schatzsuche". "Abbrechen" beendet sie.
+  Arena und Überlebenskampf gehen nicht, solange die "Laune der wilden Pals" auf "Friedlich" steht.
+
+WELT: Wetter (nur fürs Auge), Uhrzeit, Erfahrung, Teleport.
+- Welt > Teleport: Schnellreisepunkte, Alphas, eigene Orte und jeder Marker, den du auf der Karte im Spiel setzt.
+  Aus einem Dungeon heraus geht es nicht.
+
+
+TASTEN
+------
+F12                  Trainer ein- und ausblenden (fest)
+F10                  "Freie Kamera" an und aus, das Mausrad ändert ihr Tempo         Spieler > Kamera
+F9                   "Fliegen" an und aus                                            Kreativ > Kräfte
+Mausrad halten       "Aimbot" zielt                                                  Kampf > Zielen & Fangen
+Maus 5 halten        "Telekinese", beim Loslassen fliegt das Ziel weg                Kreativ > Kräfte
+Maus 4               "Machtstoß"                                                     Kreativ > Kräfte
+WASD, Leer, Strg     Fliegen und freie Kamera: steuern, hoch, runter. Umschalt ist schneller.
+
+Maus 4 und 5 sind die Seitentasten. F12 ist fest, die anderen änderst du auf der genannten Seite.
+
+
+TIPPS
+-----
+- Vor großen Bauten und dem Bearbeiten deiner Pals die Welt sichern. Der Ordner steht in LIESMICH.txt.
+- Für große Gebäude, Arena und Rennen eine freie, ebene Fläche suchen. Bäume und Felsen stehen sonst im Weg.
+- Bauwerke des Trainers entfernst du unter Kreativ > Bauwerke mit "Letztes zurücknehmen", auch nach einem
+  Neustart. Er merkt sich die letzten 30. Vorher die Kisten leeren.
+- Im Spielstand bleiben: Level, Punkte, Totems, Gegenstände, eigene Pals und ihre Angriffe, Gebautes,
+  Basis-Level und Größe der Basis. "Alles aus" ändert daran nichts.
+- Mit dem Trainer verschwinden: alle Schalter und Stufen, Wetter, Nester, hingestellte wilde Pals und Figuren.
+- Zu viel Gepäck macht dich zu langsam zum Ausweichen: Sammeln > Beute, "Gewicht der Gegenstände" auf "Nichts".

@@ -1,0 +1,90 @@
+﻿PALWORLD TRAINER: QUICK GUIDE
+=============================
+Deutsch: siehe ANLEITUNG.txt. Extracting, antivirus, updates and removal are covered in README.txt.
+
+
+GETTING STARTED IN 3 STEPS
+--------------------------
+1. Start Palworld and load your own world, then double-click start.bat.
+2. Wait until the top of the trainer says "Connected".
+3. Click an area on the left, a page at the top, then flip a switch. It works right away.
+   F12 hides the trainer so you can keep playing, F12 again brings it back.
+
+
+THE WINDOW
+----------
+- A short note below every switch says what it does. If there are several levels, the first is off or normal.
+- Search is at the top right: type a word, click a result and you are on the right page.
+- The number next to an area tells you how many features are on there. "All off" is at the bottom left.
+- Saving is automatic, everything is on again at the next start. The exceptions are "Flying", "Free camera",
+  "World speed", "Surprise visit", "Pal carousel", "Pied Piper", "Fireworks" and the games.
+- If something doesn't work, the reason appears at the bottom of the window.
+
+
+THE AREAS
+---------
+OVERVIEW: what is on right now (click to turn it off), language, "Favorites" for the selection you like best.
+
+PLAYER: protection, stamina, speed, level and points, camera.
+- Type in levels, points and effigies, then press "Set" or "Set all". They stay in your save.
+- "X-ray" at level "Rare" shows chests, eggs, effigies, Alphas and Lucky Pals through walls.
+
+COMBAT: dodging, aiming, weapons, melee.
+- "Blade Dance": hold a sword, spear or club and strike. The enemy can be up to 15 m away.
+- "Auto-dodge" only works on foot, not while riding, climbing, gliding or swimming. With "Vanilla" your
+  character runs and rolls and still gets hit sometimes, with "Teleport" it shifts a few meters aside.
+  "Counter" and "Slow motion on dodge" only do something while it is on.
+- Turn on "Aimbot", then hold the mouse wheel down: the camera follows the target for as long as you hold it.
+- "Infinite ammo" only starts working once you have loaded the weapon normally.
+
+PALS: edit your own Pals, spawn new ones, control wild ones, nests, riding, breeding.
+- Pals > Spawn Pal: pick a Pal, type in the level (it starts at 1), then "Add to party".
+- Pals > Nearby: bring over, catch, freeze or ride wild Pals within 150 m, no saddle needed.
+- "Lucky Pals", "Predator Pals" and "Number of wild Pals" only affect new Pals: travel away briefly and return.
+- "Random nests" with "Species + level" rolls any level up to the highest. Early on, take "Species".
+
+GATHERING: fishing, loot, items.
+- "Fishing": hold a rod, stand at a fishing spot, have bait with you. With "Full" you just stay where you are.
+- Gathering > Items: search, amount, "Add to inventory". What doesn't fit ends up on the ground in front of you.
+
+BASE: size, raids, workers, food, crops.
+- "Base size" (35 to 150 m) applies to all of your bases. Once you change it, it is set again at every start.
+- "Base level" only goes up. Both stay in your save.
+
+CREATIVE: build, place characters, powers, games, show.
+- Creative > Structures: pick a building, size and style, look where it should stand, "Build".
+  "Farm" is built around your Palbox: farmhouse with a kitchen, fields, ranch, Pal beds and paths. Enlarge the
+  base first under Base > Size & Raids, and the farm grows with it.
+- Grass growing through floors and paths: Base > Size & Raids, "No grass inside buildings".
+- Turn on "Telekinesis" and "Force push" first, then press the key. "Flying" works right away with F9.
+- Creative > Games: "Pal arena", "Pal race", "Survival" and "Treasure hunt". "Stop" ends them early.
+  Arena and Survival don't work while the "Mood of wild Pals" is set to "Peaceful".
+
+WORLD: weather (only for looks), time of day, EXP, teleport.
+- World > Teleport: fast travel points, Alphas, your own places and any marker you set on the in-game map.
+  It doesn't work from inside a dungeon.
+
+
+HOTKEYS
+-------
+F12                  Show and hide the trainer (fixed)
+F10                  "Free camera" on and off, the mouse wheel changes its speed     Player > Camera
+F9                   "Flying" on and off                                             Creative > Powers
+Hold mouse wheel     "Aimbot" aims                                                   Combat > Aim & Catch
+Hold mouse 5         "Telekinesis", let go and the target flies off                  Creative > Powers
+Mouse 4              "Force push"                                                    Creative > Powers
+WASD, Space, Ctrl    Flying and free camera: steer, up, down. Shift is faster.
+
+Mouse 4 and 5 are the side buttons. F12 is fixed, the others can be changed on the page shown.
+
+
+TIPS
+----
+- Back up your world before big builds or before editing your Pals. README.txt tells you which folder that is.
+- For large buildings, the arena and the race, find open, flat ground. Otherwise trees and rocks are in the way.
+- Remove what the trainer built with "Undo last" under Creative > Structures, even after a restart.
+  It remembers the last 30. Empty your chests first.
+- These stay in your save: level, points, effigies, items, your own Pals and their attacks, buildings,
+  base level and base size. "All off" doesn't change them.
+- These go away with the trainer: all switches and levels, weather, nests, wild Pals and characters you placed.
+- Carrying too much makes you too slow to dodge: set "Item weight" to "None" under Gathering > Loot.

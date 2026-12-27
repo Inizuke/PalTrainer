@@ -1,0 +1,56 @@
+﻿PALWORLD-TRAINER
+================
+English: see README.txt
+
+Für den Einzelspieler. Der Trainer verändert nur das laufende Spiel im Arbeitsspeicher, nie die Spieldateien.
+
+
+STARTEN
+-------
+1. Das ZIP ganz entpacken (Rechtsklick > "Alle extrahieren"), zum Beispiel nach Dokumente\PalTrainer.
+2. Palworld starten und eine eigene Welt laden.
+3. start.bat doppelklicken.
+4. F12 blendet den Trainer ein und aus. Oben rechts wird er beendet, dabei schaltet er alles aus.
+5. Wie alles geht, steht kurz in ANLEITUNG.txt.
+
+Es muss nichts installiert werden, Python liegt im Ordner "python" dabei.
+Die Reihenfolge ist egal: Der Trainer wartet, bis das Spiel läuft und eine Welt geladen ist.
+
+Sprache: Der Trainer spricht Deutsch oder Englisch. Umstellen geht unter Übersicht > "Sprache / Language", sofort und ohne Neustart.
+Namen von Pals, Gegenständen und Orten kommen aus dem Spiel und stehen in der Sprache, in der du Palworld spielst.
+
+
+WENN ETWAS NICHT KLAPPT
+-----------------------
+"Der Computer wurde durch Windows geschützt"
+    Das kommt bei allem, was frisch aus dem Internet ist. "Weitere Informationen" > "Trotzdem ausführen".
+Der Virenscanner meckert
+    Trainer lesen und schreiben im Speicher eines anderen Programms, das sieht für Virenscanner verdächtig aus.
+    Der ganze Trainer ist lesbarer Python-Code im Ordner "programm", du kannst also nachsehen, was er tut.
+"Palworld läuft mit Administratorrechten"
+    Palworld ohne diese Rechte starten oder auch start.bat mit Rechtsklick "Als Administrator ausführen".
+Der Trainer ist nicht zu sehen
+    Im Spiel F12 drücken. Im echten Vollbild liegt das Spiel über allem: dann im Spiel auf "Randloses Fenster" stellen.
+"Kein Einzelspieler / nicht der Host"
+    Der Trainer arbeitet nur in deiner eigenen Welt, nicht auf Servern und nicht bei anderen.
+
+
+NACH EINEM PALWORLD-UPDATE
+--------------------------
+Der Trainer sucht sich seine Speicherstellen bei jedem Start selbst, damit er die meisten Updates übersteht.
+Passt danach etwas nicht mehr, schaltet er nur die betroffenen Funktionen ab und zeigt an, was fehlt.
+Unter Übersicht > Diagnose lässt sich ein Bericht speichern. Er enthält keine Namen und keine Pfade deines Rechners.
+
+
+GUT ZU WISSEN
+-------------
+- Was an ist, merkt sich der Trainer und schaltet es beim nächsten Start wieder ein, außer Fliegen, freier Kamera,
+  Tempo der Welt, Spielen und Show. Abstellen: Übersicht > "Automatisch speichern".
+- Es bleiben auch ohne Trainer: Level, Punkte, Totems, Gegenstände, eigene Pals, Gebautes, Level und Größe der Basis.
+- Vor größeren Experimenten die Welt sichern: %LOCALAPPDATA%\Pal\Saved\SaveGames kopieren.
+- Bevor der Trainer das erste Mal einen gefangenen Pal löscht, sichert er deine Welt selbst nach "programm\backups".
+- Neue Fassung des Trainers: einfach über den alten Ordner entpacken. Einstellungen und Baupläne bleiben erhalten.
+- Entfernen: Trainer beenden, Ordner löschen. Liegt er in einem schreibgeschützten Ordner, auch %LOCALAPPDATA%\PalTrainer.
+
+Geprüft mit der Steam-Fassung unter Windows 11. Die Fassung aus dem Microsoft Store / Game Pass wird erkannt,
+ist aber noch nicht ausprobiert.
